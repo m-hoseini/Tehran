@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 62">
+<defs><g id="turret" stroke="currentColor" fill="none"><path d="M1 53V22H12V53M0 19H13V22H0ZM0 18L6.5 9 13 18ZM6.5 4V10M4 24V51M9 24V51M3 29H10M3 44H10" stroke-width="1.5"/><path d="M6 31V42H7V31Z" fill="currentColor"/><circle cx="6.5" cy="4" r="1"/></g></defs>
+<g color="#184a43" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"><use href="#turret" x="2" y="3"/><use href="#turret" x="59" y="3"/>
+<path d="M14 27H21V16H53V27H60M14 31H21V56M53 56V31H60M18 16H56M19 13H55L52 10H23ZM25 10Q33 8 37 2Q41 8 49 10M0 56H74M2 59H72M24 56V23H50V56M25 20H49M28 56V43Q28 36 37 30Q46 36 46 43V56M31 56V43Q31 37 37 34Q43 37 43 43V56"/>
+<path d="M14 56V43Q14 40 18 37Q21 40 21 43M53 56V43Q53 40 56 37Q60 40 60 43V56M26 26H31L26 32ZM48 26H43L48 32Z" fill="currentColor"/><circle fill="#ae5736" stroke="none" cx="37" cy="26" r="2.3"/></g></svg>

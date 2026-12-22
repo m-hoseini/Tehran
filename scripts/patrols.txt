@@ -1,0 +1,297 @@
+# d 170–185
+@170 Seyyed Jafar|سید جعفر;t1340 649 d630 c10 g3 b9 i6 m1 u1 a1
+170 Nayeb os-Saltaneh barracks|سربازخانهٔ نایب‌السلطنه;43 d39 a1 i1
+170 Sohrab Beyg|سهراب بیگ;24 d5 i1
+170 Yakhchal|یخچال;36
+171 Amin Hozur St|خیابان امین حضور;5 g1
+171 Amin Hozur · Hossein and Ali|امین حضور · حسین و علی;16 d17 k31 g1
+171 Eyn od-Dowleh House|خانهٔ عین‌الدوله;28 k18 g1
+171 Mirza Abbas Khan|میرزا عباس خان;20
+171 Esmail and Seyyed Hossein|اسماعیل و سید حسین;24 k14 c1 g3 i1
+171 Saqqabashi|سقاباشی;11
+171 Saqqabashi bath|حمام سقاباشی;15 k63 c1
+172 Behind Eyn od-Dowleh|پشت خانهٔ عین‌الدوله;35 k2
+172 Seyyed Mohammad Hossein garden|باغ سید محمدحسین;20
+172 Mehdi|مهدی;20 s2
+172 Nazem Khalvat|ناظم خلوت;22 k16 s5
+172 Sarcheshmeh|سرچشمه;12 d10 k84 c4 b1 g1
+172 Sardari|سرداری;69 k6 s2 b1
+173 Behind Naseri Mosque|پشت مسجد ناصری;50 k45 s1 g1
+173 Nezamiyeh St|خیابان نظامیه;7 d17 k67 c3 b2 g1 s1
+173 Ebrahim|ابراهیم;5 k11 c1
+173 Dowshan Tappeh|دوشان تپه;89 d341 u1 s2 g3 i3 b2
+174 Negarestan|نگارستان;111 d1 k3 g2 s1
+@174 Haji Abbas|حاجی عباس;t674 507 d41 g7 b4 s2 m3
+174 Nasir os-Saltaneh|نصیرالسلطنه;99 d33 g3 b1
+174 Nazem od-Dowleh|ناظم‌الدوله;26 d18 k13
+175 Navvab bath|حمام نواب;56 d9 s1 g1
+175 Mirza Hossein and Mahmud|میرزا حسین و محمود;9 s1 g1
+175 Sheikh Seyf od-Din bazaar|بازارچهٔ شیخ سیف‌الدین;98 d32 m2
+175 Khanom Bozorg|خانم بزرگ;21 d7 b1 m1
+175 Nasir ol-Molk|نصیرالملک;73 d22
+175 Seyf ol-Molk Mosque|مسجد سیف‌الملک;111 d10 b1 g1
+@175 Mohammad|محمد;t509 262 d229 g3 b4 s5 m2 c3 f1
+176 Zell os-Soltan|ظل‌السلطان;11 c1 s1
+176 Seyf ol-Molk|سیف‌الملک;34 d60
+176 Seyyed Razzaq|سید رزاق;64 d42 g2
+176 Baba Khan and Aqa Khan|باباخان و آقاخان;21 d3 b1
+176 Dahbashi Hossein|دهباشی حسین;32 d99 m2 c2 s1
+176 Khanlar Khan|خانلرخان;39 s2
+177 Sheikh Mehdi|شیخ مهدی;20
+177 Abdolhossein Khan|عبدالحسین خان;31 d6 b2 g1
+@177 Mohammad Ali|محمدعلی;t558 158 d371 c18 s5 b3 m1 e1 f1
+177 Cheragh Gaz · Mohammad|چراغ گاز · محمد;18 d86 c6 b1 s1
+177 Cheragh Gaz · Ebrahim|چراغ گاز · ابراهیم;124 d142 c2 b1 m1
+178 Cheragh Gaz · Shaban|چراغ گاز · شعبان;52 d114 c10 s2 e1
+@178 Aqababa|آقابابا;t457 190 d235 g9 s12 b4 m2 e1 y1 i2 v1
+179 Ebrahim|ابراهیم;66 d51 i1
+179 Abbas|عباس;39 d7 b1 g3 s1
+179 Ali Aqa|علی‌آقا;52 d87 s2 b2 e1 m1
+179 Hossein|حسین;16 d21 j13 g2 y1 v1
+180 Haji Hossein|حاجی حسین;16 d65 j1 s4 b1 g1
+180 Rajab Ali|رجب‌علی;33 d30 j6 s2
+@180 Aziz|عزیز;t583 230 d314 c19 s7 g2 m2 b2 a2 y1 u1 f1 v1
+181 Ali Rashti · Protestant St|علی رشتی · خیابان پروتستانی‌ها;208 d58 s6 c1 g1 b1
+181 Mohammad Khan|محمدخان;14 d102 c4 v1
+181 Allahverdi|الله‌وردی;5 d106 c8 b1 m1 u1
+182 Hasan Khan|حسن‌خان;12 d28 c6
+@182 Hossein · Arg|حسین · ارک;t363 235 d105 s10 b3 m4 f2 a1 w1 g1 e1 n1
+182 Almasiyeh|الماسیه;14 d60 l1
+182 Behind Dar ol-Fonun|پشت معلم‌خانهٔ دارالفنون;36 d11 s5 m1 e1
+182 Torkmanha|ترکمان‌ها;64 d18 b2 g1 s4 f1 w1 m1 a1 n1
+183 Takyeh Dowlat|تکیهٔ دولت;16 s1 l1
+@183 Mohammad Borujerdi|محمد بروجردی;t357 221 d119 b3 s6 m5 e2 w1
+183 Nezam od-Dowleh|نظام‌الدوله;141 d41 m3 e2 s4 b1
+183 Naseriyeh St|خیابان ناصریه;14 d38 j1 b1 w1 m1
+184 Nezam ol-Molk|نظام‌الملک;61 d34 s2 m1
+@184 Gholamreza|غلامرضا;t667 253 d392 s7 b6 M4 e1 c2 g1
+184 Mehdi|مهدی;99 d7 s5 b1 e1
+184 Rest of Naseriyeh|بقیهٔ ناصریه;42 d32 m1
+184 Khorasaniha|خراسانی‌ها;32
+185 Hayat Shahi|حیاط شاهی;51 d20 s2 b3 l1 e1
+185 Marvi|مروی;16 d106 b1 c1 g1
+185 Moat · Dowlat|کنار خندق · دولت;8 d63 m1 c1
+@185 Mohammad Kashi|محمد کاشی;d147
+185 Chapkhaneh · Ala od-Dowleh|چاپخانه · علاءالدوله;d135
+185 Chapkhaneh · joint shops|چاپخانه · مشترک;d12
+# s 186–204
+@186 Shaban|شعبان;t276 131 c6 b4 i2 d107 g23 l1 u1
+186 Soleyman · Hasanabad|سلیمان · حسن‌آباد;101 l1 k39 b3 i1 g17 u1
+187 Seyfollah and Mohammad|سیف‌الله و محمد;6 d14 k35 c6 b2 g4
+@188 Hasan|حسن;t683 611 g21 d203 c3 i1 b7 M2
+188 Ebrahim · Bastan|ابراهیم · باستان;254 d6 k32 b1 s1 g16
+188 Mohammad Kuchak|محمد کوچک;20 d12 k20 c1 b1
+189 Dr Mirza Ebrahim|میرزا ابراهیم دکتر;100 d5 k42 c1 b2 s2
+189 Mehdi|مهدی;20 d7 k33 c1 b1 i1 s5
+189 Mohammad|محمد;90 k20 s1 g4
+190 Mirza Mahmud Khazaneh|میرزا محمود خزانه;68 d1 k4 m1 s1
+190 Yuzbashi Abdollah|یوزباشی عبدالله;40 d3 k9 l1 b1 g1
+@190 Ramazan|رمضان;t425 265 g17 i7 d121 b3 c4 p2 z1 s7
+190 Dahbashi Hossein|دهباشی حسین;33 d13 k38 c1 b1 s1 i1 g1 p1
+190 Mokhtar os-Saltaneh|مختارالسلطنه;30 k9 b2 s3 p1
+191 Hossein Kuchekeh|حسین کوچکه;66 d1 k26 i2 g1
+191 Mohammad Hossein Kar|محمدحسین کر;104 d10 k8 s2 g7 i3
+191 Ali|علی;22 z1 i1 g7
+@192 Baqer|باقر;t1119 629 d368 s34 b8 g74 c4 f1 l1
+192 Zerangi|زرنگی;8 d29 k14 c1 l1 b1
+192 Isa|عیسی;41 d3 k15 c1 b2 s4 g7
+192 Azim Khan|عظیم‌خان;9 c1
+193 Haji Mehdi Khan|حاجی مهدی خان;29 k24
+193 Vaqfi|وقفی;31 d11 k2 s1
+193 Haji Reza|حاجی رضا;39 d11 j1 k17 b2 g2 s4
+193 Glassworks St|خیابان بلورسازی;26 k6 s2 b1
+193 Sarab Vazir|سرآب وزیر;112 k29 f1 s4 g8
+194 Bagh-e Jannat · new street|پشت باغ جنت · خیابان جدید;60 d1 k6 s2 g12
+194 Bagh-e Jannat · Mirza Isa|پشت باغ جنت · میرزا عیسی;43 k17 s2 g14
+195 Chaharsuq-e Chubi|چهارسوق چوبی;124 k9 b2 s11 g5
+196 Qavam Daftar|قوام دفتر;60 k29 s5 g26
+@196 Mohammad Ali|محمدعلی;t1291 930 d324 b13 s18 p1 e2 c2
+197 Mashhadi Yusef|مشهدی یوسف;390 d110 k56 p1 c2 s7 b5
+197 Ahmad|احمد;142 d19 k18
+197 Baqer|باقر;113 d10 k24 s3 b2
+198 Kordbacheh|کردبچه;43 b1
+198 Mahiha|ماهی‌ها;32 k1 s2
+198 Mashhadi Aqa|مشهدی آقا;196 d41 k23 e3 b4 s4
+@198 Reza|رضا;t396 177 d211 b4 M3 e1
+198 Meydan|میدان;28
+199 Aqa Seyyed Sadeq|آقا سید صادق;31
+199 Rashtiha|رشتی‌ها;12
+199 Galubandak|گلوبندک;47
+199 Seddiq ol-Molk|صدیق‌الملک;12
+199 Kordha|کردها;42
+199 Reza · shops and facilities|رضا · دکان‌ها و بناهای عمومی;d211 b4 M3 e1
+@200 Sohbat|صحبت;t746 644 d88 s6 b5 m1 e2 g1
+200 Ali Akbar and Taqi Khan|علی اکبر و تقی‌خان;209 d41 k15 b2 s4 g1
+200 Gholamreza|غلامرضا;190 d12 k4
+200 Haji Aqa|حاجی آقا;111
+200 Dahbashi Habib|دهباشی حبیب;119 d15 m1 e2 b1 s1
+@201 Seyyed Ali Akbar|سید علی اکبر;t916 595 d261 s38 b9 M5 e4 c3 g1
+201 Ebrahim · to Mirza Ebrahim|ابراهیم · تا خانهٔ میرزا ابراهیم;51 s2 b1
+201 Dabbaghkhaneh to Vazir Daftar|دباغ‌خانه تا وزیر دفتر;60 s5 b2
+201 Dabbaghkhaneh to Ab-Bakhshkan|دباغ‌خانه تا آب‌بخش‌کن;54 s3 b1
+201 Mashhadi Esmail|مشهدی اسماعیل;117 b1 s1
+202 Qapuchibashi|قاپوچی‌باشی;32 s3
+202 Rest of Mashhadi Esmail|بقیهٔ مشهدی اسماعیل;25 s3
+202 Nad Ali|نادعلی;110 c1 m1 e1 b2 s10
+202 Mohammad|محمد;114 b4 s4
+202 Seyyed Ali Akbar · shops and other sites|سید علی اکبر · دکان‌ها و دیگر بناها;d252 c3 l2 m1 e3 s5
+@203 Vahhab|وهاب;t640 466 d141 g18 b6 c4 m2 s2 a1
+203 Kashiha|کاشی‌ها;182 m1
+203 Shahzadeh|شاهزاده;274 s1
+203 Vahhab · shops and other sites|وهاب · دکان‌ها و دیگر بناها;d133 c4 a1 b6 m1
+204 Vahhab · named gardens|وهاب · باغ‌های نام‌برده;g13
+# b 204–212
+@204 Rajab Ali|رجب‌علی;t464 300 d143 M5 s5 b4 e4 c2
+205 Pachenar · Molla Hossein|پاچنار · ملا حسین;51 b2 s3 x1
+205 Hatmakers’ market|بازار کلاه‌دوزها;54 d5 l1 s4 e1
+205 Pachenar · shops and other sites|پاچنار · دکان‌ها و بناهای دیگر;51 d98 c2 b1 e1 g1
+205 Malekabad|ملک‌آباد;137 d22 q2
+206 Rajab Ali · religious sites|رجب‌علی · اماکن مذهبی;e2 l2 m2
+@206 Yusef|یوسف;t595 213 d357 s13 c4 b4 e2 m2
+206 Yusef · local account|یوسف · شرح محلی;259 d351 x1 c3 b5 m2 e4 s13
+@207 Haji Esmail|حاجی اسماعیل;t618 413 d169 b7 M11 g6 e4 s6
+207 Haft Tan|هفت تن;212 m1 e1 b1 s3 g2
+207 Haji Safar Ali|حاجی صفرعلی;240 k1 x1 l1 m1 e2 b4 s3 g1
+208 Haji Esmail · shops and sites|حاجی اسماعیل · دکان‌ها و بناها;d166 c1
+208 Haji Esmail · religious sites|حاجی اسماعیل · اماکن مذهبی;l5 m4 e1
+@208 Esmail|اسماعیل;t403 307 d68 s13 c5 b4 e3 m2 y1
+208 Ghariban|غریبان;133 d1 k3 c1 e1 b1 s3
+209 Kallehparha|کله‌پرها;62 s2
+209 Ali Khan Bashi|علی خان باشی;108 d4 k1 c3 q2 p1 e2 b2 m1 s8
+209 Remaining Ghariban shops and houses|بقیهٔ دکان‌ها و خانه‌های غریبان;1 d70 c1 e1
+@210 Shokrollah|شکرالله;t1794 1392 d371 c15 b8 g2 i2 f2 e1 v1
+210 Gholam Hossein|غلامحسین;130 d2 c2 i2
+210 Mohammad|محمد;86 d5 c1
+210 Mozaffar · I|مظفر · ۱;108 d36 c1 g1 b2
+211 Mozaffar · II|مظفر · ۲;98 d12 f14 m1
+211 Jalil|جلیل;129 d32 k1 c1
+211 Hossein|حسین;104 d28 k17 c3
+211 Haji Reza|حاجی رضا;89 d20 k4 b1
+211 Hossein Kashani|حسین کاشانی;99
+212 Ali|علی;173 d44 k16 b2
+212 Sheikh Ali|شیخ علی;249 d79 k1 c7 q2 b2 e1 v1
+@212 Mohammad Hasan Khan · separate market|محمد حسن‌خان · بازار مستقل;t1359 d1325 c34
+# c 222–231
+@222 Gholamreza and Rahim|غلامرضا و رحیم;t1614 1183 d415 b11 m2 e3
+222 Pesteh Beyg, Kharqaniha and Dar Dar|پسته بیگ، خرقانی‌ها و در دار;35
+222 Qajar · right side|قاجار · دست راست;126
+222 Bagh-e Pesteh Beyg|باغ پسته بیگ;73
+223 Saheb Khanom|صاحب خانم;15
+223 Posht-e Mast Bandi|پشت ماست‌بندی;33 b1
+223 Khanlarkhani|خانلرخانی;9
+223 Haji Mohammad Taqi|حاجی محمدتقی;7
+223 Abolqasem Shirazi|ابوالقاسم شیرازی;25 e1
+223 Aqa Mahmud|آقا محمود;10
+223 Kharqaniha|خرقانی‌ها;26
+223 Behind Kharqaniha bath|پشت حمام خرقانی‌ها;12
+223 Dust Ali Khan bath|حمام دوست‌علی خان;11
+223 Saghirha|صغیرها;63
+223 Seyyed Reza Baqqal|سید رضا بقال;16
+224 Haji Alang|حاجی النگ;9
+224 Kashian|کاشیان;21
+224 Sabuniha|صابونی‌ها;19
+224 Goldsmiths’ tekyeh|تکیهٔ زرگرها;57
+224 Goldsmiths to Seshanbeh bath|زرگرها تا حمام سه‌شنبه;30
+224 Printing house|چاپ‌خانه;49
+224 Hammam Khanom to the bath|حمام خانم تا حمام;20
+224 Hammam Khanom to Pahlavan Sharif|حمام خانم تا پهلوان شریف;20
+224 Hammam Khanom to Molla Qadir|حمام خانم تا ملا قدیر;54
+224 Sar Pulak|سرپولک;33
+224 Sar Pulak to Seyyed Esmail|سرپولک تا سید اسماعیل;21
+225 Chal Meydan tekyeh|تکیهٔ چال میدان;24
+225 Zarrataniha|زرتانی‌ها;88
+225 Behind Sar Pulak Mosque|پشت مسجد سرپولک;73
+225 Zalu’iha|زالویی‌ها;11
+225 Behind Seyyed Esmail shrine|پشت امامزاده سید اسماعیل;6
+225 Gholamreza and Rahim · shops|غلامرضا و رحیم · دکان‌ها;d76
+225 Molla Qadir market|بازارچهٔ ملا قدیر;d106
+225 Pesteh Beyg to Yahya shrine|پسته بیگ تا امامزاده یحیی;d85
+225 Pesteh Beyg to Kharqaniha bath|پسته بیگ تا حمام خرقانی‌ها;d66
+225 Navvab market|بازارچهٔ نواب;d45
+225 Old glassworks|شیشه‌گرخانهٔ قدیم;d24
+226 Near Seyyed Esmail|نزدیک سید اسماعیل;d16
+226 Seshanbeh bath area and other sites|حوالی حمام سه‌شنبه و دیگر بناها;d6 b9 m2 e3
+@226 Ali|علی;t575 412 d146 c5 m1 i4 g1 b5 a1
+226 Qebleh bath|حمام قبله;67
+226 Shahab ol-Molk|شهاب‌الملک;45
+226 Mirza Ataollah|میرزا عطاءالله;49
+226 Dulab Gate|دروازهٔ دولاب;240
+227 Ali · remaining entries|علی · بقیهٔ پاتوق;d213 k21 c5 b5 i4 a1 g1
+@227 Jafar|جعفر;t925 415 d110 b4 e1 c11 q0 M2 g1
+227 Railway station|گار;188
+227 Firuzeh bath|حمام فیروزه;64
+228 Haji Mohammad Kazem|حاجی محمدکاظم;92
+228 Najjar Bashi|نجار باشی;12
+228 Behind ruined bath|پشت حمام خرابه;45
+228 Darvishha|درویش‌ها;43
+228 Haji Abolfathi|حاجی ابوالفتحی;89
+228 Molla Ali|ملا علی;43
+228 Haji Molla Jafar|حاجی ملاجعفر;56
+228 Masur|ماسور;29
+228 Najjar Bashi and environs|نجار باشی و حوالی;29
+228 Jafar · shops and properties|جعفر · دکان‌ها و املاک;d103 g2 q4 l1 c1 b5 m1 e1
+@229 Hasan|حسن;t982 d372 b5 596 c7 e1 v1
+229 Golshan bath to Arab quarter|حمام گلشن تا محلهٔ عرب‌ها;30
+229 Arab quarter and environs|محلهٔ عرب‌ها و غیره;105
+229 Old Abdolazim Gate · Mohammad|دروازهٔ قدیم حضرت عبدالعظیم · محمد;14
+229 Haji Ali Asghar Khazaneh|حاجی علی‌اصغر خزانه;20
+229 Esmail Bazzaz|اسماعیل بزاز;70
+229 Wheat storehouse|انبار گندم;67
+229 Behind the barracks|پشت سربازخانه;90
+230 Behind caravanserais and Amin os-Soltan Sq|پشت خانات و میدان امین‌السلطان;42
+230 Haji Mohammad Ali Qassab|حاجی محمدعلی قصاب;45
+230 Haji Sharif Khabbaz|حاجی شریف خباز;35
+230 Seyyed Allah Hu|سید الله هو;8
+230 Abdolhamid Khan|عبدالحمید خان;52
+230 Mohammad and Hasan · remaining sites|محمد و حسن · بقیهٔ پاتوق;d395 c7 b6 e1
+@230 Abbas|عباس;t734 d351 366 c10 b3 a1 m1 v1
+231 Sar-e Qabr-e Aqa|سر قبر آقا;355
+231 Abbas · remaining sites|عباس · بقیهٔ پاتوق;d252 c8 b3 q2 a1 v1
+# o 232–241
+@232 Seyyed Hasan|سید حسن;280 d227 s15 b8 M5 g4 e1
+233 Ezzat od-Dowleh|عزت‌الدوله;9 s3 b1
+233 Fakhr ol-Molk|فخرالملک;11 g1 e1 b1
+233 Molla Shokrollah|ملا شکرالله;11 m1 s1
+233 Mohammad Hossein Arbab|محمدحسین ارباب;41 s2
+233 Mohammad · shops|محمد · دکان‌ها;d39
+233 Akhund Molla Ali Asghar|آخوند ملا علی اصغر;96 b2 s1
+233 Mahmud · shops|محمود · دکان‌ها;d32
+234 Qavam od-Dowleh|قوام‌الدوله;80 s2
+234 Mirza Nasrollah Khan|میرزا نصرالله خان;30 s2
+234 Abshar|آب‌شر;26 s1
+234 Haji Ali Akbar|حاجی علی اکبر;78 s1
+234 Hossein and Sheikh Reza · shops|حسین و شیخ رضا · دکان‌ها;d87 b1 m3
+234 Qajarha|قجرها;292 g1
+234 Jafar · shops|جعفر · دکان‌ها;d80 b1 m1
+@235 Mohammad Sadeq|محمدصادق;t825 450 d340 c8 b7 M4 e4 g2
+235 Dahbashi Ali|دهباشی علی;139 g1
+235 Ali · shops and facilities|علی · دکان‌ها و بناها;d140 c5 b3 m1
+235 Gholam Ali|غلامعلی;94 e3 b1 s4 g1
+236 Gholam Ali · shops|غلامعلی · دکان‌ها;d40
+236 Hasan|حسن;133 m1 b1 s6
+236 Mobarak · Jewish quarter|مبارک · محلهٔ یهودی‌ها;67 e1
+236 Mobarak · shops|مبارک · دکان‌ها;d113 b1 c2 x3
+@236 Esmail|اسماعیل;t1045 598 d399 s20 b12 c10 M4 g2 r2
+237 Pamenar · Vaqfi|پامنار · وقفی;30
+237 Seddiq od-Dowleh|صدیق‌الدوله;21 s1 g1
+237 Aqa Seyyed Jamal|آقا سید جمال;38 b1 s1
+237 Baqer · shops|باقر · دکان‌ها;d247 c4 b2 m1
+237 Mohammad Sadeq Khan Amin Nezam|محمدصادق خان امین نظام;77 s3 b1 l1
+238 Ali · shops|علی · دکان‌ها;d8
+238 Sadr-e Azam|صدر اعظم;93 c1 s3 b1 g1
+238 Hayat Shahi|حیاط شاهی;99 b2 s6
+238 Jewish lane|کوچهٔ یهودی‌ها;89 r2 s2
+238 Mohammad Taqi · shops|محمدتقی · دکان‌ها;d81 c2
+239 Rokn od-Dowleh|رکن‌الدوله;139 s2
+239 Zeyn ol-Abedin · shops|زین‌العابدین · دکان‌ها;d10 b4 m1
+@239 Heydar|حیدر;t742 397 d32 c9 s7 M3 b3 e3
+239 Haji Sheikh Ali Pishnamaz|حاجی شیخ علی پیش‌نماز;148 m1 l1 e1 b1 s4
+239 Rahman · shops|رحمان · دکان‌ها;d71 c1
+240 Mohammad Ali Mirza|محمدعلی میرزا;11 s3
+240 Haji Seyyed Kazem|حاجی سید کاظم;17
+240 Jameh Mosque|مسجد جامع;14
+240 Kohneh Chin market|بازار کهنه‌چین‌ها;15
+240 Aqa Seyyed Abdollah|آقا سید عبدالله;64 e1
+240 Aqa Mahmud|آقا محمود;42
+240 Jewish homes|خانه‌های یهودی‌ها;76
+240 Dahbashi Hossein · shops|دهباشی حسین · دکان‌ها;d241 e1 m1 l1 b1 x1 c7
